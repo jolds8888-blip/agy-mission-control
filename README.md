@@ -12,6 +12,7 @@
 
 <p>
   <a href="#-architecture"><img src="https://img.shields.io/badge/Architecture-MCP_App_+_Go-0f172a?style=for-the-badge" alt="Architecture"></a>
+  <a href="docs/USER_GUIDE.md"><img src="https://img.shields.io/badge/User_Guide-Beginner_Friendly-0284c7?style=for-the-badge&logo=bookstack&logoColor=white" alt="User Guide"></a>
   <a href="#-60-second-quickstart"><img src="https://img.shields.io/badge/Quickstart-1_Command-06b6d4?style=for-the-badge" alt="Quickstart"></a>
   <a href="https://github.com/jolds8888-blip/agy-mission-control/actions"><img src="https://img.shields.io/badge/CI-Go_Test_&_UI_Build-10b981?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI Status"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge" alt="MIT License"></a>
@@ -83,16 +84,25 @@ cd agy-mission-control
 ./scripts/install.sh
 ```
 
-### 2. Enable Telegram Notifications (Optional)
-Create a `.env` file in your workspace (or `~/.gemini/config/.env`):
+### 2. Enable Telegram Notifications (3 Minutes, Beginner-Friendly)
+
+> **New to Telegram bots?** Read the full step-by-step **[Complete User Guide (`docs/USER_GUIDE.md`)](docs/USER_GUIDE.md)** (how to get a token from `@BotFather`, find your numeric ID via `@userinfobot`, why clicking **Start** inside your new bot chat is mandatory, and phone commands).
+
+Create a global Antigravity `.env` file (`~/.gemini/config/.env`) so every project works out of the box:
 ```env
 TELEGRAM_BOT_TOKEN=123456:ABC-your-bot-token
 TELEGRAM_CHAT_ID=123456789
 ```
 
-To run the standalone Go Telegram command listener (`/status`, `/tasks`, `/snapshot`) on a server or terminal:
+<p align="center">
+  <a href="docs/USER_GUIDE.md">
+    <img src="assets/telegram-setup-guide.png" alt="3-Minute Telegram Setup Guide" width="92%" />
+  </a>
+</p>
+
+To also reply to `/status`, `/tasks`, and `/snapshot` commands from your phone:
 ```bash
-./bin/agy-mission-control --telegram-daemon
+./bin/agy-mission-control --cwd=/path/to/your/project --telegram-daemon
 ```
 
 ### 3. Available MCP Tools
