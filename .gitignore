@@ -1,0 +1,5 @@
+bin/
+ui/node_modules/
+.agy_sentinel/
+.env
+.DS_Store

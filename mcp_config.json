@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mission_control": {
+      "command": "${PLUGIN_ROOT}/bin/agy-mission-control",
+      "args": ["--data_dir=${PLUGIN_DATA}"]
+    }
+  }
+}

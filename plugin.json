@@ -1,0 +1,13 @@
+{
+  "name": "agy-mission-control",
+  "description": "Interactive MCP App side-pane dashboard + Go Telegram notification bridge for Antigravity 2.0",
+  "author": {
+    "name": "jolds8888-blip",
+    "url": "https://github.com/jolds8888-blip"
+  },
+  "homepage": "https://github.com/jolds8888-blip/agy-mission-control",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jolds8888-blip/agy-mission-control"
+  }
+}
